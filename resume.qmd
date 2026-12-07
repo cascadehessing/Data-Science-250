@@ -6,7 +6,7 @@ title: Cascade Hessing's Resume
 Business Analyst
 
 <div id="webaddress">
-<a href="cascade.hessing@byui.edu">cascade.hessing@byui.edu</a>
+<a href="cascadehessing@byui.edu">cascade.hessing@byui.edu</a>
 </div>
 
 
